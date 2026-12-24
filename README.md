@@ -1,8 +1,8 @@
 [client]: https://github.com/ushahidi/platform-client
-[download]: https://github.com/ushahidi/platform-release/releases
+[download]: https://github.com/ushahidi/platform/releases
 [setup-guides]: https://docs.ushahidi.com/platform-developer-documentation/development-and-code/setup_alternatives
 [support]: https://www.ushahidi.com/support
-[rest-api-docs]: https://docs.ushahidi.com/platform-developer-documentation/tech-stack/api-documentation
+[rest-api-docs]: https://docs.ushahidi.com/platform-developer-documentation/dev-legacy-v3/tech-stack/api-documentation
 [getin]: https://www.ushahidi.com/support/get-involved
 [issues]: https://github.com/ushahidi/platform/issues
 [ush2]: https://github.com/ushahidi/Ushahidi_Web
